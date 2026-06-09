@@ -1,0 +1,130 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      width: 95%;
+      min-height: 95vh;
+      background-color: #0E4B43;
+      color: #000;
+    }
+
+    header {
+      padding: 25px 45px;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    header a {
+      color: #000;
+      font-size: 30px;
+    }
+
+    main {
+      display: flex;
+      align-items: center;
+      padding: 20px 60px;
+      gap: 40px;
+    }
+
+    section {
+      flex: 1;
+    }
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .left h1 {
+      color: #c79bd6;
+      font-size: 44px;
+      font-style: italic;
+      font-weight: 500;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.35);
+      margin-bottom: 20px;
+    }
+
+    .left img {
+      width: 400px;
+      max-width: 100%;
+      margin: 20px 0;
+    }
+
+    .left h2 {
+      color: #c8e1a5;
+      font-size: 38px;
+      font-style: italic;
+      font-weight: 500;
+      margin-top: 10px;
+    }
+
+    .left p {
+      color: #d8e7b8;
+      font-size: 22px;
+      font-style: italic;
+      margin-top: 6px;
+    }
+
+    .right {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .right img {
+      width: 300px;
+      max-width: 100%;
+    }
+
+    .right h2 {
+      font-size: 34px;
+      margin-top: 10px;
+      margin-bottom: 30px;
+    }
+
+    form {
+      width: 10
+      
+      0%;
+      max-width: 460px;
+    }
+
+    label {
+      display: block;
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    input {
+      width: 100%;
+      height: 58px;
+      border-radius: 4px;
+      padding: 0 18px;
+      font-size: 22px;
+      background: #f4ede6;
+      margin-bottom: 42px;
+    }
+
+    a {
+      display: inline-block;
+      color: #000;
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    button {
+      display: block;
+      width: 300px;
+      height: 50px;
+      margin: 0 auto;
+      border-radius: 25px;
+      background: #f4ede6;
+      font-size: 26px;
+      cursor: pointer;
+    }
